@@ -71,8 +71,8 @@ const karan = {
       <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" /> <img src="https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white" /> <img src="https://img.shields.io/badge/Tailwind_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/karan5772/MyTute"><img src="https://raw.githubusercontent.com/karan5772/MyTute/refs/heads/main/frontend/public/Screenshot1.png" alt="MyTute AI" /></a>
-      <h4><a href="https://github.com/karan5772/MyTute">MyTute AI</a></h4>
+      <a href="https://mytute.karanchoudhary.dev"><img src="https://raw.githubusercontent.com/karan5772/MyTute/refs/heads/main/frontend/public/Screenshot1.png" alt="MyTute AI" /></a>
+      <h4><a href="https://mytute.karanchoudhary.dev">MyTute AI</a> · <a href="https://github.com/karan5772/MyTute">code</a></h4>
       <sub>RAG tutor that answers from your own PDFs and YouTube transcripts, with per-user isolated vector collections.</sub><br/><br/>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
     </td>
@@ -85,7 +85,7 @@ const karan = {
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Repo Review](https://github.com/karan5772/ai-revierer) | AI code review for GitHub repos: finds bugs and risky patterns, charts code quality | React · Node · OpenAI SDK · CodeMirror |
+| [Repo Review](https://github.com/karan5772/ai-repo-reviewer) | AI code review for GitHub repos: finds bugs and risky patterns, charts code quality | React · Node · OpenAI SDK · CodeMirror |
 | [Agentic CLI Dev Tool](https://github.com/karan5772/codingAgent) | CLI agent with a plan → act → observe loop that builds full-stack apps from a prompt | Node.js · OpenAI |
 | [DSASnippets](https://github.com/karan5772/dsasnippets) | Coding platform with AI-generated problems, Judge0 code execution, streaks and leaderboards | React · PostgreSQL · Judge0 · Docker |
 | [QuizApp](https://github.com/karan5772/quizApp) | Coding and MCQ quizzes with analytics for students and educators | MERN |
@@ -102,7 +102,7 @@ const karan = {
 | Client | What I built |
 |---|---|
 | [Basant, BKBIET fest](https://bkbietbasant.in) | Ticketing system with booking portal, admin dashboard and QR scanner app at the gate, used by **900+ attendees** |
-| [BKBIHE college](https://bkbihe.vercel.app) | 15+ page institutional site with a Gemini-powered admission enquiry assistant |
+| [BKBIHE college](https://bkbihe.vercel.app) | 15+ page institutional site with an online admission enquiry form |
 | [Shree Anupam Hotel & Resort](https://anupam-six.vercel.app) | Hotel site with live room availability and a wedding and event quote system |
 | [The Bliss Hotel](https://thebliss-hotel.vercel.app) | Hotel site with availability checker, restaurant and conference hall pages |
 | Icon Saloon, Pilani | Salon slot booking with Razorpay reservation fee and QR receipts |
