@@ -73,7 +73,7 @@ const karan = {
     <td width="50%" valign="top">
       <a href="https://mytute.karanchoudhary.dev"><img src="https://raw.githubusercontent.com/karan5772/MyTute/refs/heads/main/frontend/public/Screenshot1.png" alt="MyTute AI" /></a>
       <h4><a href="https://mytute.karanchoudhary.dev">MyTute AI</a> · <a href="https://github.com/karan5772/MyTute">code</a></h4>
-      <sub>RAG tutor that answers from your own PDFs and YouTube transcripts, with per-user isolated vector collections. Offline tests raised passages found from 80% to 93%.</sub><br/><br/>
+      <sub>RAG tutor that answers from your own PDFs and YouTube transcripts, with per-user isolated vector collections.</sub><br/><br/>
       <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" /> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" /> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
     </td>
   </tr>
